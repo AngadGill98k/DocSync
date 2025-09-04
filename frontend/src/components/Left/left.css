@@ -1,0 +1,28 @@
+.left_wrapper{
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.search{
+    width: 100%;
+    
+}
+
+.project_list{
+    width: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.add{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+}

@@ -1,0 +1,9 @@
+.nav_con{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    flex-direction: row;
+    align-items: center;
+}
